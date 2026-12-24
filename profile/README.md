@@ -33,4 +33,4 @@ or
 
 Issues and pull requests are welcome. Read [CONTRIBUTING.md](https://github.com/candlewright/gm-prep-skills/blob/main/CONTRIBUTING.md) first. Report security problems privately, as [SECURITY.md](https://github.com/candlewright/gm-prep-skills/blob/main/SECURITY.md) describes.
 
-The project has one maintainer, so replies can take several days. Everything is MIT licensed.
+The project has one maintainer, so replies can take several days. `gm-prep-skills` is MIT licensed.
